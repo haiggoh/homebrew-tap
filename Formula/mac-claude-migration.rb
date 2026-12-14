@@ -3,8 +3,8 @@ class MacClaudeMigration < Formula
   homepage "https://github.com/haiggoh/mac-claude-migration"
   # Tag source archive (not a release asset) so the tap's hourly bump-formulas
   # workflow repoints this url+sha256 at each new release automatically.
-  url "https://github.com/haiggoh/mac-claude-migration/archive/refs/tags/v0.3.2.tar.gz"
-  sha256 "aee4b316d9ec9fe22119fc1ada128f4bde6bfc4af39cb0c66e9e28e5eaf2f64d"
+  url "https://github.com/haiggoh/mac-claude-migration/archive/refs/tags/v0.3.3.tar.gz"
+  sha256 "d26fa909557126591024960c9f6b69bf623745d20cff624150eb83831eb6413f"
   license "MIT"
 
   depends_on :macos
