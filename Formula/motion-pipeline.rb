@@ -3,8 +3,8 @@ class MotionPipeline < Formula
   homepage "https://github.com/haiggoh/motion-pipeline"
   # release asset built with `git archive` (deterministic); the auto-generated
   # archive/refs/tags tarball is NOT byte-stable across downloads
-  url "https://github.com/haiggoh/motion-pipeline/releases/download/v0.10.4/mp-0.10.4.tar.gz"
-  sha256 "396e68db8678b841d2c889e55bec0829997473edf4064a070656591d8c1fc388"
+  url "https://github.com/haiggoh/motion-pipeline/releases/download/v0.11.0/mp-0.11.0.tar.gz"
+  sha256 "4efbbbc986163b71feabf81e80fce4589cb439464db15515ade6c689344e291b"
   license "Apache-2.0"
 
   depends_on "python@3.14"
