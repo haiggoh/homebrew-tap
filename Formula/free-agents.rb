@@ -1,8 +1,8 @@
 class FreeAgents < Formula
   desc "Run Claude Code on free inference: local MLX models and free cloud APIs"
   homepage "https://github.com/haiggoh/free-agents"
-  url "https://github.com/haiggoh/free-agents/releases/download/v0.83.5/free-agents-0.83.5.tar.gz"
-  sha256 "496748407848ea8d20e42ffab4940d088c417254d00d257cbf03cfb631bda477"
+  url "https://github.com/haiggoh/free-agents/releases/download/v0.84.0/free-agents-0.84.0.tar.gz"
+  sha256 "9dd7e2526684cca94a748f8b39fe1bd87cb81f067dffedf43b122031a72bb075"
   license "MIT"
 
   # csl and the launchers need bash 4+ (associative arrays); macOS ships bash 3.2.
